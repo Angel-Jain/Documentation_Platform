@@ -383,7 +383,7 @@ function App() {
 
     setIsPublishing(true)
     try {
-      const { url, method } = getPagePublishRequest(activePageId)
+      const { url, method } = getPagePublishRequest(activePageId, activeWorkspaceId)
 
       const res = await fetch(url, {
         method,
